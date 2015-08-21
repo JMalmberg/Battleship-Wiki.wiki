@@ -1,10 +1,6 @@
 Welcome to the Battleship Wiki!
 
-Team  
-Ben Jackson  
-Joakim Malmberg  
-Long Kim  
-S Dawson  
+[Team and Title](https://github.com/JMalmberg/Battleship-Wiki/wiki/Team-and-Title)   
 
 [Gameplay Overview](https://github.com/JMalmberg/Battleship-Wiki/wiki/Gameplay-Overview)  
 -story(a few sentences)  
