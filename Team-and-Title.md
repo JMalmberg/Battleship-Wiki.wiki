@@ -4,3 +4,4 @@ The members of the team are:
 * Ben Jackson
 * Vince Kim
 * Shayne Dawson
+* Joakim Malmberg
