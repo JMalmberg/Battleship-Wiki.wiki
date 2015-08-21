@@ -11,5 +11,3 @@ Only able to see your own battlefield for ships. Moves have to be inside a 10x10
 * Marker to indicate if you hit a battleship
 * Square blocks to make up the grid
 
-## Sounds
-Sound to play if you miss an opponents ship and one for when you hit it.
