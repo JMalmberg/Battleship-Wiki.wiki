@@ -6,7 +6,9 @@ Target Platform : Paper,plastic board, Video game , mobile devices, computers.
 
 Visual Style: A 10x10 square grid,individual squares in the grid are identified by letter and number.
 
-Audio Style: No sound shall be played 
+Audio Style: 
+* Paper and Pencil : Player announcement
+* The rest : System sound, explosion  
 
 
 
