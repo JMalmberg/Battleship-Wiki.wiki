@@ -14,7 +14,4 @@ Only able to see your own battlefield for ships. Moves have to be inside a 10x10
 * Loser image for whoever doesn't win
 
 ## Sounds
-* Winner/loser sound
-* Explosion for when a player hits a battleship
-* Sound for missing a battleship
-
+No sounds at the moment.
