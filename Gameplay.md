@@ -16,3 +16,6 @@ Game should end when one person has destroyed the other persons battleships or o
 
 ## Sounds
 No sounds at the moment.
+
+##Target platform
+for the initial development this project will target a desktop platform opperating inside a gui window.
