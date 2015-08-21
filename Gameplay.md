@@ -10,4 +10,11 @@ Only able to see your own battlefield for ships. Moves have to be inside a 10x10
 * Picture of a battleship 
 * Marker to indicate if you hit a battleship
 * Square blocks to make up the grid
+* Victory image for whoever wins
+* Loser image for whoever doesn't win
+
+## Sounds
+* Winner/loser sound
+* Explosion for when a player hits a battleship
+* Sound for missing a battleship
 
