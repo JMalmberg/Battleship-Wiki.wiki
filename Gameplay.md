@@ -1,12 +1,15 @@
-                                              # Gameplay
+# Gameplay
 
-                                               How to play
+## How to play
 The game battleship is a 2 player game where each opponent places battleships on a 10x10 grid. A player move involves clicking a tile on the grid to try and hit the opponents battleship. If a player hits the opponents battleship, they get another turn until they miss. The winner is whoever sinks the opponents battleships first. 
 
-                                              ## ** Images **
+## Legal Moves
+Only able to see your own battlefield for ships. Moves have to be inside a 10x10 grid. If you do hit a battleship, you are allowed to take another move until you miss.
+
+## Images 
 * Picture of a battleship 
 * Marker to indicate if you hit a battleship
 * Square blocks to make up the grid
 
-                                             ## **Sounds**
+## Sounds
 Sound to play if you miss an opponents ship and one for when you hit it.
