@@ -12,3 +12,4 @@
 
 ##[Assets](https://github.com/JMalmberg/Battleship-Wiki/wiki/Assets)  
   
+##[Known Issues](https://github.com/JMalmberg/Battleship-Wiki/wiki/Known-Issues)  
