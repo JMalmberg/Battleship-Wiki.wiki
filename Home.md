@@ -12,4 +12,6 @@
 
 ##[Assets](https://github.com/JMalmberg/Battleship-Wiki/wiki/Assets)  
   
-##[Known Issues](https://github.com/JMalmberg/Battleship-Wiki/wiki/Known-Issues)  
+##[Known Issues](https://github.com/JMalmberg/Battleship-Wiki/wiki/Known-Issues)
+
+##[Extension Ideas](https://github.com/JMalmberg/Battleship-Wiki/wiki/extension-ideas-and-feature-requests) 
