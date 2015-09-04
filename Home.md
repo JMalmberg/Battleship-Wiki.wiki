@@ -15,3 +15,5 @@
 ##[Known Issues](https://github.com/JMalmberg/Battleship-Wiki/wiki/Known-Issues)
 
 ##[Extension Ideas](https://github.com/JMalmberg/Battleship-Wiki/wiki/extension-ideas-and-feature-requests) 
+
+##[Original Functionality](https://github.com/JMalmberg/Battleship-Wiki/wiki/Original-functionality)
