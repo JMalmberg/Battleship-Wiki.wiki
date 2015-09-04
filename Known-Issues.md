@@ -1,5 +1,5 @@
-##General bugs(does not function as it should)  
+###General bugs(does not function as it should)  
 
-##Optimisation (inefficient or redundant code)
+###Optimisation (inefficient or redundant code)
 
-##Missing Features
+###Missing Features
